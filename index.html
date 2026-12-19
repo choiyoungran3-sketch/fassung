@@ -68,6 +68,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .st .y{width:68px;height:32px;white-space:nowrap;border-radius:999px;background:#142440;border:1px solid #4a5b85;display:grid;place-items:center;font-weight:700;font-size:14px;position:relative;z-index:1}
 .st.hot .y{background:var(--gold);color:var(--navy);border-color:var(--gold)}
 .st b{display:block;font-size:16.5px}.st span{color:#b9c3db;font-size:14.5px;line-height:1.45;display:block}
+.hphoto{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:22px;margin-bottom:16px;border:1px solid #33497a}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="hero" id="top">
@@ -81,9 +82,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
         <a class="btn ghost" href="#test">1분 공부 성향 테스트</a>
       </div>
     </div>
+    <div class="hright">
+    <img class="hphoto" src="hero.jpg" alt="FASSUNG 파성학원 안내 데스크" width="640" height="427">
     <div class="road dk" aria-label="FASSUNG 입시 로드맵">
       <h3>FASSUNG 입시 로드맵</h3>
       <div id="road"></div>
+    </div>
     </div>
   </div>
 </header>
